@@ -10,12 +10,8 @@ Whether you're learning Excel for the first time or looking to sharpen your skil
 
 📂 Repository Structure
 
-Excel-Exercise-Files/
-│
 ├── Beginner/
-
 ├── Intermediate/
-
 ├── Advanced/
 
 ---
