@@ -78,7 +78,7 @@ Whether you're learning Excel for the first time or looking to sharpen your skil
 
 🛠 Requirements
 
-- Microsoft Excel 2019, Excel 2021, or Microsoft 365
+- Microsoft Excel 2019, Excel 2021, Excel 2024 or Microsoft 365
 - Basic computer skills
 - A willingness to learn through practice
 
